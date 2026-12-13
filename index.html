@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#211810">
+
+<title>Chuyện Người Con Gái Nam Xương</title>
+
+<style>
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:Arial,Tahoma,sans-serif;
+    color:#f5e8ce;
+    background:
+    linear-gradient(rgba(20,15,12,.65),rgba(20,15,12,.88)),
+    url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=2000&q=85")
+    center/cover fixed;
+    letter-spacing:normal;
+    word-spacing:normal;
+}
+
+.moon{
+    position:fixed;
+    top:65px;
+    right:12%;
+    width:85px;
+    height:85px;
+    background:#f5dfaa;
+    border-radius:50%;
+    box-shadow:0 0 45px #f5dfaa99;
+    opacity:.8;
+}
+
+.decoration{
+    position:fixed;
+    color:#d8b779;
+    font-size:35px;
+    opacity:.6;
+    animation:float 5s infinite ease-in-out;
+}
+
+.d1{top:20%;left:5%}
+.d2{bottom:15%;right:7%}
+.d3{top:65%;left:8%}
+
+@keyframes float{
+    50%{transform:translateY(-15px) rotate(15deg)}
+}
+
+.container{
+    position:relative;
+    max-width:1000px;
+    width:94%;
+    margin:45px auto;
+    padding:40px 35px;
+    text-align:center;
+    background:rgba(27,21,17,.91);
+    border:1px solid #b99a68;
+    border-radius:12px;
+    box-shadow:0 20px 60px #0009;
+}
+
+.subtitle{
+    color:#d6b77e;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:3px;
+}
+
+h1{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:clamp(30px,5vw,48px);
+    line-height:1.35;
+    color:#e9cb91;
+    margin:28px 0 15px;
+    letter-spacing:normal;
+}
+
+.line{
+    width:110px;
+    height:2px;
+    background:#c5a36b;
+    margin:22px auto;
+}
+
+.author{
+    font-family:Georgia,"Times New Roman",serif;
+    font-style:italic;
+    color:#d9c5a3;
+    font-size:18px;
+}
+
+.intro{
+    max-width:700px;
+    margin:25px auto;
+    color:#e7dcc9;
+    font-size:16px;
+    line-height:1.8;
+}
+
+.video-title{
+    margin:35px 0 18px;
+    font-family:Georgia,"Times New Roman",serif;
+    color:#e8c98f;
+    font-size:23px;
+}
+
+.video-box{
+    width:100%;
+    padding:7px;
+    background:#b99a68;
+    border-radius:8px;
+    box-shadow:0 12px 35px #0009;
+}
+
+.video{
+    width:100%;
+    aspect-ratio:16/9;
+    background:#000;
+}
+
+.video iframe{
+    width:100%;
+    height:100%;
+    border:0;
+    display:block;
+}
+
+.youtube-button{
+    display:inline-block;
+    margin-top:22px;
+    padding:14px 25px;
+    border-radius:5px;
+    color:#24190e;
+    background:linear-gradient(135deg,#e8cb94,#b99355);
+    text-decoration:none;
+    font-weight:bold;
+    transition:.25s;
+}
+
+.youtube-button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px #0006;
+}
+
+.footer{
+    margin-top:35px;
+    padding-top:22px;
+    border-top:1px solid #796344;
+    color:#c9b28b;
+    font-family:Georgia,"Times New Roman",serif;
+    font-style:italic;
+    line-height:1.8;
+}
+
+@media(max-width:600px){
+    .container{
+        padding:28px 15px;
+        margin:20px auto;
+    }
+    .moon{
+        width:55px;
+        height:55px;
+        top:20px;
+    }
+    .subtitle{
+        letter-spacing:2px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="moon"></div>
+<div class="decoration d1">✿</div>
+<div class="decoration d2">✿</div>
+<div class="decoration d3">✧</div>
+
+<main class="container">
+
+    <div class="subtitle">
+        VĂN HỌC VIỆT NAM · TRUYỆN TRUYỀN KỲ
+    </div>
+
+    <h1>
+        CHUYỆN NGƯỜI CON GÁI<br>
+        NAM XƯƠNG
+    </h1>
+
+    <div class="line"></div>
+
+    <div class="author">
+        Tác giả: Nguyễn Dữ
+    </div>
+
+    <p class="intro">
+        Một câu chuyện cảm động về số phận người phụ nữ
+        trong xã hội phong kiến, qua cuộc đời đầy oan khuất
+        của Vũ Nương. Tác phẩm ngợi ca vẻ đẹp, phẩm chất
+        và khát vọng hạnh phúc của người phụ nữ Việt Nam.
+    </p>
+
+    <div class="video-title">
+        ✦ XEM VIDEO TÁC PHẨM ✦
+    </div>
+
+    <div class="video-box">
+        <div class="video">
+            <iframe
+                src="https://www.youtube.com/embed/TsD2N-6AnwU?rel=0"
+                title="Chuyện người con gái Nam Xương"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+    <a
+        class="youtube-button"
+        href="https://youtu.be/TsD2N-6AnwU"
+        target="_blank"
+        rel="noopener noreferrer">
+        ▶ MỞ VIDEO TRÊN YOUTUBE
+    </a>
+
+    <div class="footer">
+        ❧ ✦ ❧<br>
+        Chuyện người con gái Nam Xương<br>
+        Một tác phẩm giàu giá trị nhân đạo của văn học trung đại Việt Nam.
+    </div>
+
+</main>
+
+</body>
+</html>
